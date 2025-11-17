@@ -1,11 +1,13 @@
 {
-  "name": "genai-js-course",
+  "name": "langchain-js-genai-projects",
   "version": "1.0.0",
-  "description": "",
+  "description": "Practical Generative AI and LangChain projects, developed with JavaScript/TypeScript and Node.js. Includes RAG, VectorStores, LLMs (AWS Bedrock, GPT) and Chatbot implementation.",
   "main": "index.js",
   "type": "module",
   "license": "MIT",
   "private": false,
+  "author": {
+    "name": "Irineu Marcelo Maioli - immaioli"},
   "engines": {
     "node": ">= 14.0.0",
     "npm": ">= 6.0.0"
