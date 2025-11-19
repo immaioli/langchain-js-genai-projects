@@ -3,10 +3,13 @@ import { ChatOpenAI } from "@langchain/openai";
 
 dotenv.config();
 
-const llm = new ChatOpenAI();
+// Using gpt-5-nano because it is the last free version of GPT-5.
+const llm = new ChatOpenAI({
+  modelName: "gpt-5-nano",
+});
 
 const response = await llm.invoke(
   "Describe the importance of learning generative AI for javascript developers in 50 words."
 );
 
-console.log(response);
+console.log(response.content);
