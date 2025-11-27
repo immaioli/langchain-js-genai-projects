@@ -1,3 +1,9 @@
+/**
+ * This code crawls the Langchain documentation website and returns an array of URLs pointing to each document.
+ * The full documentation takes a very long time to download, so a short documentation is provided for the course.
+ * The LANGCHAIN_DOCS_HOME and LANGCHAIN_DOCS_PREFIX variables are used to construct the URLs of the documents.
+*/
+
 import * as cheerio from "cheerio";
 import fetch from "node-fetch";
 import urlModule from "url";
