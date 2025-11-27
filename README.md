@@ -4,36 +4,22 @@
 
 This repository contains all the practical code, exercises, and projects featured in the [Generative AI & LangChain for JavaScript Developers](https://www.udemy.com/course/genai-langchain-for-javascript-developers/) Udemy course. The course empowers JavaScript and Node.js professionals to create advanced generative AI applications, leveraging frameworks like LangChain.js and integrating industry-leading LLM providers.
 
-## Who Should Take This Course?
+---
 
-This resource is for developers and architects with JavaScript and Node.js experience interested in harnessing LLMs for modern applications. It's ideal for those seeking practical, project-based learning to advance their generative AI skills.
+## Technologies Used
 
-## Course Journey
+- Node.js
+- TypeScript
+- LangChain.js
+- LLM providers:
+  - AWS Bedrock
+  - GPT
+  - Anthropic
+- Vector databases:
+  - Pinecone
+- Other libraries for embeddings, RAG, crawlers, loaders, text splitters
 
-- **Environment Setup**: Get started with all required tools.
-- **Core Concepts**: Build foundational LangChain and LLM-powered projects.
-- **Advanced Modules**: Apply retrieval-augmented generation (RAG), embeddings, conversational memory, and more.
-- **Real-World Applications**: Develop hands-on projects and reusable code snippets.
-
-## Key Topics Covered
-
-- LangChain.js fundamentals and advanced features
-- LLM integration (AWS Bedrock, GPT, Anthropic, etc.)
-- Building and using PromptTemplates
-- Output parsers and chains (including legacy & LCEL)
-- LLM parameters: temperature, top-p, top-k
-- LangSmith for experiment tracking/debugging
-- Embeddings & vector databases (e.g., Pinecone)
-- Retrieval-Augmented Generation (RAG)
-- Utility tools: crawlers, loaders, text splitters
-- Memory and chat history management
-
-## What’s Included?
-
-- Full source code for all course modules
-- Hands-on exercises with solutions in the repository
-- Lifetime course and repo updates
-- Access to the exclusive Discord community for support and GenAI discussion
+---
 
 ## Prerequisites
 
@@ -42,17 +28,62 @@ This resource is for developers and architects with JavaScript and Node.js exper
 - VS Code (recommended, but not required)
 - Free or trial accounts for some AI/bot providers
 
-## How to Use This Repository
+---
 
-git clone https://github.com/immaioli/langchain-js-genai-projects.git
+## Installation
 
-Navigate to each module for specific README and setup instructions.
+1. Clone the repository: git clone https://github.com/immaioli/langchain-js-genai-projects.git
 
-## Disclaimer
+2. Install dependencies: npm install
 
-- This is an intermediate-to-advanced resource and assumes prior coding experience.
-- Certain LLM providers may charge for usage, but free options and workarounds are included.
-- The views expressed in this repo and course are the author’s own and not those of any employer.
+---
+
+## Configuration
+
+- Set up environment variables as needed (see example.env):
+  - OPENAI_API_KEY (register for a free API key at <https://beta.openai.com/account/api-keys>)
+  - AWS_ACCESS_KEY_ID (register for a free AWS account at <https://aws.amazon.com/>, and see <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html> for more information)
+  - AWS_ACCESS_KEY_SECRET (register for a free AWS account at <https://aws.amazon.com/>, and see <https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html> for more information)
+  - ANTHROPIC_API_KEY (register for a free API key at <https://www.anthropic.ai/docs/getting-started>)
+  - LANGCHAIN_TRACING_V2 (register for a free API key at <https://langchain.ai/docs/getting-started>)
+  - LANGCHAIN_API_KEY (register for a free API key at <https://langchain.ai/docs/getting-started>)
+  - PINECONE_API_KEY (register for a free API key at <https://www.pinecone.io/docs/getting-started>)
+
+---
+
+## How to Run
+
+- Navigate to each module for specific README and setup instructions.
+- Run scripts as per module documentation.
+
+---
+
+## Project Structure
+
+```
+src/                          # Active code modules
+├── llmChain/                 # LLM chain examples
+├── rag/                      # Retrieval-Augmented Generation examples
+└── utils/                    # Utility functions
+
+docs/                         # Documentation
+└── langchain/                # LangChain guides
+```
+
+---
+
+## Features
+
+- Full source code for all course modules
+- Hands-on exercises with solutions
+- LangChain.js fundamentals and advanced features
+- LLM integration and parameters
+- Embeddings & vector databases
+- Retrieval-Augmented Generation (RAG)
+- Memory and chat history management
+- LangSmith for experiment tracking/debugging
+
+---
 
 ## Credits and References
 
