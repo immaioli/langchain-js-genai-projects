@@ -1,3 +1,9 @@
+/**
+ * This code snippet initializes the Google Generative AI Embeddings model
+ * and uses it to embed the query "What is vector embedding?" into a vector.
+ * The result is an array of length 1 containing the embedded query.
+ */
+
 import dotenv from "dotenv";
 import { GoogleGenerativeAIEmbeddings } from "@langchain/google-genai"; 
 
